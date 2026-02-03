@@ -1,0 +1,53 @@
+{
+  "name": "Friends n Funds",
+  "version": "0.1.0",
+  "type": "module",
+  "private": false,
+  "access": "public",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./bin/init.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "node scripts/build.js",
+    "build:raw": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "deploy:vercel": "node scripts/deploy.js",
+    "deploy:raw": "vercel --prod",
+    "cleanup": "node scripts/cleanup.js"
+  },
+  "dependencies": {
+    "@radix-ui/react-label": "^2.1.1",
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.50.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "dotenv": "^16.4.7",
+    "lucide-react": "^0.469.0",
+    "next": "^15",
+    "react": "^19",
+    "react-dom": "^19",
+    "tailwind-merge": "^2.6.0",
+    "tailwindcss-animate": "^1.0.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vercel/sdk": "^1.9.0",
+    "crypto": "^1.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "15.0.3",
+    "localtunnel": "^2.0.2",
+    "pino-pretty": "^13.0.0",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
