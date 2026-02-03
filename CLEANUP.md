@@ -11,11 +11,10 @@ This document lists all the dead code that has been removed from the codebase af
 - ✅ `src/components/ui/wallet/SignSolanaMessage.tsx` - Solana message signing
 - ✅ `src/components/ui/tabs/WalletTab.tsx` - Wallet management tab
 
-**Note:** `SignIn.tsx` was kept as it's used for Farcaster authentication (not wallet-related)
+**Note:** `SignIn.tsx` was removed.
 
 ### Provider Components
 - ✅ `src/components/providers/WagmiProvider.tsx` - Wagmi wallet provider
-- ✅ `src/components/providers/SafeFarcasterSolanaProvider.tsx` - Solana wallet provider
 
 ### Smart Contract Files
 - ✅ `contracts/FriendsNFundsGame.sol` - Solidity smart contract
@@ -30,8 +29,6 @@ From `package.json`:
 - ✅ `wagmi` - Ethereum wallet connection library
 - ✅ `viem` - Ethereum utilities library
 - ✅ `@rainbow-me/rainbowkit` - Wallet UI components
-- ✅ `@farcaster/miniapp-wagmi-connector` - Farcaster-Wagmi connector
-- ✅ `@farcaster/mini-app-solana` - Solana wallet adapter for Farcaster
 - ✅ `@solana/wallet-adapter-react` - Solana wallet React hooks
 - ✅ `@tanstack/react-query` - Used by Wagmi (no longer needed)
 - ✅ `mipd` - Wallet detection library (unused)
@@ -47,7 +44,7 @@ From `package.json`:
 - ✅ `src/components/ui/wallet/index.ts` - Removed wallet component exports (kept SignIn)
 
 ### Providers
-- ✅ `src/app/providers.tsx` - Removed WagmiProvider and SafeFarcasterSolanaProvider
+- ✅ `src/app/providers.tsx` - Removed unused providers
 
 ### Utilities
 - ✅ `src/lib/errorUtils.tsx` - Removed viem-specific error handling
@@ -62,10 +59,7 @@ The following directories are now empty but left in place:
 ## Remaining Code
 
 The following components remain but are **not wallet-related**:
-- `src/components/ui/wallet/SignIn.tsx` - Used for Farcaster authentication (SIWF)
-- `src/auth.ts` - Uses `viemConnector` for Farcaster auth verification (not payments)
-
-These are kept because they're essential for Farcaster authentication, not blockchain transactions.
+All mini-app authentication components have been removed.
 
 ## Verification
 

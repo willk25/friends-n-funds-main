@@ -17,7 +17,6 @@ The application has been migrated from using Ethereum smart contracts (via Wagmi
 - `wagmi` - Ethereum wallet connection library
 - `viem` - Ethereum utilities library
 - `@rainbow-me/rainbowkit` - Wallet UI components
-- `@farcaster/miniapp-wagmi-connector` - Farcaster-Wagmi connector
 
 ## Files Created
 
@@ -130,6 +129,5 @@ The webhook handles:
 ## Notes
 
 - Wallet-related components (WalletTab, SendEth, etc.) remain in the codebase but are not used
-- Farcaster authentication still uses viemConnector (this is for auth, not payments)
 - The app no longer requires users to connect wallets
 - All payments are processed through Whop's infrastructure

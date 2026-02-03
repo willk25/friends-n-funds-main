@@ -5,8 +5,7 @@ import { APP_NAME } from "~/lib/constants";
 export const dynamic = 'force-dynamic';
 
 export async function GET(request: NextRequest) {
-  const { searchParams } = new URL(request.url);
-  const fid = searchParams.get('fid');
+  void request;
 
   return new ImageResponse(
     (
